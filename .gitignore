@@ -1,0 +1,6 @@
+AGENTS.md
+/target/
+*.bak
+*.exe
+*.lnk
+*.tmp
